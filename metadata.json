@@ -1,0 +1,6 @@
+{
+  "name": "SovereignCam",
+  "description": "Zero-custody, BYOC (Bring Your Own Cloud) privacy bridge for CCTV cameras. Route motion-triggered clips directly to your own Google Drive, OneDrive, or AWS S3 with 0 MB server persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
